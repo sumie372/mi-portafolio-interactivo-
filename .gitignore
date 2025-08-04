@@ -1,0 +1,10 @@
+# Ignorar la carpeta de módulos de Node.js (común en proyectos JavaScript)
+node_modules/
+	
+# Ignorar archivos específicos del sistema operativo
+.DS_Store    # Archivos ocultos de macOS
+Thumbs.db    # Archivos de caché de miniaturas de Windows
+	
+# Ignorar archivos de VS Code específicos del usuario o proyecto
+.vscode/     # Carpeta de configuración de VS Code para el proyecto
+*.code-workspace # Archivo de workspace de VS Code si lo usas
